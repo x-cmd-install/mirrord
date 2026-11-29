@@ -48,12 +48,12 @@ Total: **265,923** lines of code across **1073** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 13 | 113 | 77 | 5 | 8 | 0 |
-| last60d | 2026-09-29 | 30 | 275 | 77 | 7 | 8 | 0 |
-| 90d | 2026-08-30 | 46 | 393 | 77 | 9 | 8 | 0 |
-| last180d | 2026-06-01 | 87 | 760 | 77 | 17 | 8 | 0 |
-| 360d | 2025-12-03 | 100 | 1164 | 77 | 43 | 8 | 0 |
-| last720d | 2024-12-08 | 100 | 1703 | 77 | 235 | 8 | 3210 |
+| 30d | 2026-10-30 | 13 | 110 | 77 | 5 | 8 | 167 |
+| last60d | 2026-09-30 | 29 | 267 | 77 | 7 | 8 | 820 |
+| 90d | 2026-08-31 | 46 | 389 | 77 | 9 | 8 | 1114 |
+| last180d | 2026-06-02 | 87 | 756 | 77 | 17 | 8 | 1616 |
+| 360d | 2025-12-04 | 100 | 1164 | 77 | 43 | 8 | 2007 |
+| last720d | 2024-12-09 | 100 | 1700 | 77 | 234 | 8 | 3210 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for mirrord lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:21:27Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T06:54:01Z._
