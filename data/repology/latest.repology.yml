@@ -1,3 +1,12 @@
+- repo: wakemeops
+  subrepo: devops
+  binname: mirrord
+  visiblename: mirrord
+  version: 3.281.0
+  origversion: 3.281.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: aur
   srcname: mirrord
   binname: mirrord
@@ -16,7 +25,7 @@
   visiblename: mirrord-bin
   version: 3.290.0
   origversion: 3.290.0-1
-  status: newest
+  status: outdated
   summary: Run your service in the context of your cloud environment.
   maintainers:
     - komex@aur
@@ -25,9 +34,9 @@
 - repo: chocolatey
   binname: mirrord
   visiblename: mirrord (Kubernetes dev tool)
-  version: 3.289.0
+  version: 3.292.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Run local code in the context of your Kubernetes environment.
 - repo: nix_stable_25_05
   srcname: mirrord
@@ -65,9 +74,9 @@
 - repo: nix_unstable
   srcname: mirrord
   visiblename: mirrord
-  version: 3.287.0
+  version: 3.292.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Run local processes in the context of Kubernetes environment
   maintainers:
     - wentworth@outlook.com
@@ -133,15 +142,6 @@
   visiblename: mirrord
   version: 3.282.0
   origversion: 3.282.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: mirrord
-  visiblename: mirrord
-  version: 3.281.0
-  origversion: 3.281.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
