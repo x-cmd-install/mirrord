@@ -14,11 +14,11 @@ x install mirrord
 
 ## Code insight
 
-Total: **265,923** lines of code across **1073** files in the top 5 languages.
+Total: **265,927** lines of code across **1073** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 217,544 | 6,106 | 28,726 | 924 |
+| Rust | 217,548 | 6,106 | 28,726 | 924 |
 | Json | 17,292 | 0 | 1 | 33 |
 | Tsx | 7,769 | 146 | 608 | 60 |
 | Yaml | 6,473 | 1,363 | 1,504 | 18 |
@@ -33,27 +33,27 @@ Total: **265,923** lines of code across **1073** files in the top 5 languages.
 ## Release
 
 - **Latest**: `3.292.0` (2026-11-26)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-29
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 5,433 · **Forks**: 228 · **Open issues**: 1,240 · **Contributors**: 72
+- **Stars**: 5,434 · **Forks**: 229 · **Open issues**: 1,240 · **Contributors**: 72
 
 ## Totals (cumulative)
 
-- **Releases**: 484 · **Merged PRs**: 3050 · **Open PRs**: 77 · **Closed issues**: 1231 · **Open issues**: 9 · **Commits**: 4914
+- **Releases**: 484 · **Merged PRs**: 3053 · **Open PRs**: 79 · **Closed issues**: 1231 · **Open issues**: 9 · **Commits**: 4917
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 13 | 110 | 77 | 5 | 8 | 167 |
-| last60d | 2026-09-30 | 29 | 267 | 77 | 7 | 8 | 820 |
-| 90d | 2026-08-31 | 46 | 389 | 77 | 9 | 8 | 1114 |
-| last180d | 2026-06-02 | 87 | 756 | 77 | 17 | 8 | 1616 |
-| 360d | 2025-12-04 | 100 | 1164 | 77 | 43 | 8 | 2007 |
-| last720d | 2024-12-09 | 100 | 1700 | 77 | 234 | 8 | 3210 |
+| 30d | 2026-10-31 | 12 | 112 | 79 | 5 | 8 | 99 |
+| last60d | 2026-10-01 | 28 | 264 | 79 | 7 | 8 | 644 |
+| 90d | 2026-09-01 | 44 | 384 | 79 | 9 | 8 | 1056 |
+| last180d | 2026-06-03 | 87 | 756 | 79 | 17 | 8 | 1599 |
+| 360d | 2025-12-05 | 100 | 1167 | 79 | 43 | 8 | 2005 |
+| last720d | 2024-12-10 | 100 | 1699 | 79 | 233 | 8 | 3210 |
 
 ## Release assets
 
@@ -78,6 +78,14 @@ Total: **265,923** lines of code across **1073** files in the top 5 languages.
 | [mirrord_mac_universal.shasum256](https://github.com/metalbear-co/mirrord/releases/download/3.292.0/mirrord_mac_universal.shasum256) | 92 B | `other` |
 | [mirrord_mac_universal.zip](https://github.com/metalbear-co/mirrord/releases/download/3.292.0/mirrord_mac_universal.zip) | 155.6 MiB | `other` |
 
+## Distribution status
+
+Reported by **57** distros on [repology.org](https://repology.org/project/mirrord). **2** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `3.292.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for mirrord lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mirrord` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +95,4 @@ Install metadata for mirrord lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T06:54:01Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T07:39:05Z._
