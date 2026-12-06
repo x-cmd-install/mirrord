@@ -33,27 +33,27 @@ Total: **271,744** lines of code across **1083** files in the top 5 languages.
 ## Release
 
 - **Latest**: `3.294.0` (2026-12-03)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-06
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 5,439 · **Forks**: 228 · **Open issues**: 1,240 · **Contributors**: 72
+- **Stars**: 5,441 · **Forks**: 228 · **Open issues**: 1,240 · **Contributors**: 72
 
 ## Totals (cumulative)
 
-- **Releases**: 486 · **Merged PRs**: 3099 · **Open PRs**: 67 · **Closed issues**: 1232 · **Open issues**: 8 · **Commits**: 4962
+- **Releases**: 486 · **Merged PRs**: 3100 · **Open PRs**: 68 · **Closed issues**: 1232 · **Open issues**: 8 · **Commits**: 4963
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 11 | 137 | 67 | 6 | 7 | 144 |
-| last60d | 2026-10-06 | 27 | 284 | 67 | 7 | 7 | 689 |
-| 90d | 2026-09-06 | 43 | 415 | 67 | 10 | 7 | 1101 |
-| last180d | 2026-06-08 | 85 | 788 | 67 | 18 | 7 | 1644 |
-| 360d | 2025-12-10 | 100 | 1207 | 67 | 42 | 7 | 2050 |
-| last720d | 2024-12-15 | 100 | 1742 | 67 | 234 | 7 | 3250 |
+| 30d | 2026-11-06 | 11 | 138 | 68 | 6 | 7 | 122 |
+| last60d | 2026-10-07 | 27 | 279 | 68 | 7 | 7 | 543 |
+| 90d | 2026-09-07 | 43 | 414 | 68 | 10 | 7 | 1068 |
+| last180d | 2026-06-09 | 85 | 786 | 68 | 18 | 7 | 1623 |
+| 360d | 2025-12-11 | 100 | 1208 | 68 | 42 | 7 | 2046 |
+| last720d | 2024-12-16 | 100 | 1741 | 68 | 234 | 7 | 3251 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for mirrord lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:11:23Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T06:58:20Z._
