@@ -14,11 +14,11 @@ x install mirrord
 
 ## Code insight
 
-Total: **280,567** lines of code across **1095** files in the top 5 languages.
+Total: **282,664** lines of code across **1098** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 230,801 | 6,452 | 30,121 | 944 |
+| Rust | 232,898 | 6,529 | 30,282 | 947 |
 | Json | 17,515 | 0 | 1 | 32 |
 | Tsx | 8,189 | 146 | 611 | 61 |
 | Yaml | 6,475 | 1,363 | 1,504 | 18 |
@@ -32,51 +32,59 @@ Total: **280,567** lines of code across **1095** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `3.295.0` (2026-12-08)
-- **Last commit**: 2026-12-09
+- **Latest**: `3.296.0` (2026-12-09)
+- **Last commit**: 2026-12-10
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 5,451 · **Forks**: 229 · **Open issues**: 1,240 · **Contributors**: 72
+- **Stars**: 5,452 · **Forks**: 229 · **Open issues**: 1,240 · **Contributors**: 72
 
 ## Totals (cumulative)
 
-- **Releases**: 487 · **Merged PRs**: 3135 · **Open PRs**: 55 · **Closed issues**: 1232 · **Open issues**: 8 · **Commits**: 4998
+- **Releases**: 488 · **Merged PRs**: 3143 · **Open PRs**: 53 · **Closed issues**: 1232 · **Open issues**: 8 · **Commits**: 5006
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 12 | 169 | 55 | 6 | 7 | 157 |
-| last60d | 2026-10-10 | 27 | 299 | 55 | 7 | 7 | 578 |
-| 90d | 2026-09-10 | 43 | 436 | 55 | 9 | 7 | 1103 |
-| last180d | 2026-06-12 | 86 | 808 | 55 | 17 | 7 | 1658 |
-| 360d | 2025-12-14 | 100 | 1239 | 55 | 41 | 7 | 2081 |
-| last720d | 2024-12-19 | 100 | 1773 | 55 | 231 | 7 | 3283 |
+| 30d | 2026-11-10 | 13 | 173 | 50 | 6 | 7 | 165 |
+| last60d | 2026-10-11 | 28 | 303 | 53 | 7 | 7 | 586 |
+| 90d | 2026-09-11 | 43 | 443 | 53 | 9 | 7 | 1111 |
+| last180d | 2026-06-13 | 87 | 816 | 53 | 17 | 7 | 1666 |
+| 360d | 2025-12-15 | 100 | 1247 | 53 | 41 | 7 | 2089 |
+| last720d | 2024-12-20 | 100 | 1780 | 53 | 231 | 7 | 3288 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [libmirrord_layer_linux_aarch64.so](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/libmirrord_layer_linux_aarch64.so) | 16.1 MiB | `native/linux/arm64` |
-| [libmirrord_layer_linux_x86_64.so](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/libmirrord_layer_linux_x86_64.so) | 10.9 MiB | `native/linux/x64` |
-| [libmirrord_layer_mac_universal.dylib](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/libmirrord_layer_mac_universal.dylib) | 43.1 MiB | `other` |
-| [mirrord.exe](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/mirrord.exe) | 119.5 MiB | `other` |
-| [mirrord.exe.sha256](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/mirrord.exe.sha256) | 64 B | `other` |
-| [mirrord.msi](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/mirrord.msi) | 34.4 MiB | `other` |
-| [mirrord.msi.sha256](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/mirrord.msi.sha256) | 64 B | `other` |
-| [mirrord_layer_win.dll](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/mirrord_layer_win.dll) | 9.0 MiB | `other` |
-| [mirrord_layer_win.dll.sha256](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/mirrord_layer_win.dll.sha256) | 64 B | `other` |
-| [mirrord_linux_aarch64](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/mirrord_linux_aarch64) | 103.0 MiB | `native/linux/arm64` |
-| [mirrord_linux_aarch64.shasum256](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/mirrord_linux_aarch64.shasum256) | 92 B | `native/linux/arm64` |
-| [mirrord_linux_aarch64.zip](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/mirrord_linux_aarch64.zip) | 38.2 MiB | `native/linux/arm64` |
-| [mirrord_linux_x86_64](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/mirrord_linux_x86_64) | 108.9 MiB | `native/linux/x64` |
-| [mirrord_linux_x86_64.shasum256](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/mirrord_linux_x86_64.shasum256) | 91 B | `native/linux/x64` |
-| [mirrord_linux_x86_64.zip](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/mirrord_linux_x86_64.zip) | 39.9 MiB | `native/linux/x64` |
-| [mirrord_mac_universal](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/mirrord_mac_universal) | 399.0 MiB | `other` |
-| [mirrord_mac_universal.shasum256](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/mirrord_mac_universal.shasum256) | 92 B | `other` |
-| [mirrord_mac_universal.zip](https://github.com/metalbear-co/mirrord/releases/download/3.295.0/mirrord_mac_universal.zip) | 158.3 MiB | `other` |
+| [libmirrord_layer_linux_aarch64.so](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/libmirrord_layer_linux_aarch64.so) | 16.1 MiB | `native/linux/arm64` |
+| [libmirrord_layer_linux_x86_64.so](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/libmirrord_layer_linux_x86_64.so) | 10.9 MiB | `native/linux/x64` |
+| [libmirrord_layer_mac_universal.dylib](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/libmirrord_layer_mac_universal.dylib) | 43.1 MiB | `other` |
+| [mirrord.exe](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/mirrord.exe) | 119.5 MiB | `other` |
+| [mirrord.exe.sha256](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/mirrord.exe.sha256) | 64 B | `other` |
+| [mirrord.msi](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/mirrord.msi) | 34.4 MiB | `other` |
+| [mirrord.msi.sha256](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/mirrord.msi.sha256) | 64 B | `other` |
+| [mirrord_layer_win.dll](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/mirrord_layer_win.dll) | 9.0 MiB | `other` |
+| [mirrord_layer_win.dll.sha256](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/mirrord_layer_win.dll.sha256) | 64 B | `other` |
+| [mirrord_linux_aarch64](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/mirrord_linux_aarch64) | 103.1 MiB | `native/linux/arm64` |
+| [mirrord_linux_aarch64.shasum256](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/mirrord_linux_aarch64.shasum256) | 92 B | `native/linux/arm64` |
+| [mirrord_linux_aarch64.zip](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/mirrord_linux_aarch64.zip) | 38.2 MiB | `native/linux/arm64` |
+| [mirrord_linux_x86_64](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/mirrord_linux_x86_64) | 109.0 MiB | `native/linux/x64` |
+| [mirrord_linux_x86_64.shasum256](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/mirrord_linux_x86_64.shasum256) | 91 B | `native/linux/x64` |
+| [mirrord_linux_x86_64.zip](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/mirrord_linux_x86_64.zip) | 39.9 MiB | `native/linux/x64` |
+| [mirrord_mac_universal](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/mirrord_mac_universal) | 399.9 MiB | `other` |
+| [mirrord_mac_universal.shasum256](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/mirrord_mac_universal.shasum256) | 92 B | `other` |
+| [mirrord_mac_universal.zip](https://github.com/metalbear-co/mirrord/releases/download/3.296.0/mirrord_mac_universal.zip) | 158.5 MiB | `other` |
+
+## Distribution status
+
+Reported by **58** distros on [repology.org](https://repology.org/project/mirrord). **1** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `3.294.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -87,4 +95,4 @@ Install metadata for mirrord lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T10:51:56Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:03:33Z._
