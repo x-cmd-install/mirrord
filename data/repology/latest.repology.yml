@@ -1,9 +1,20 @@
+- repo: nix_stable_25_11
+  srcname: mirrord
+  visiblename: mirrord
+  version: 3.173.2
+  origversion: null
+  status: outdated
+  summary: Run local processes in the context of Kubernetes environment
+  maintainers:
+    - wentworth@outlook.com
+  licenses:
+    - MIT
 - repo: wakemeops
   subrepo: devops
   binname: mirrord
   visiblename: mirrord
-  version: 3.285.0
-  origversion: 3.285.0-1~ops2deb
+  version: 3.294.0
+  origversion: 3.294.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -36,23 +47,12 @@
   visiblename: mirrord (Kubernetes dev tool)
   version: 3.294.0
   origversion: null
-  status: untrusted
+  status: outdated
   summary: Run local code in the context of your Kubernetes environment.
 - repo: nix_stable_25_05
   srcname: mirrord
   visiblename: mirrord
   version: 3.141.0
-  origversion: null
-  status: outdated
-  summary: Run local processes in the context of Kubernetes environment
-  maintainers:
-    - wentworth@outlook.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: mirrord
-  visiblename: mirrord
-  version: 3.173.2
   origversion: null
   status: outdated
   summary: Run local processes in the context of Kubernetes environment
@@ -85,9 +85,9 @@
 - repo: nix_unstable
   srcname: mirrord
   visiblename: mirrord
-  version: 3.292.0
+  version: 3.294.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Run local processes in the context of Kubernetes environment
   maintainers:
     - wentworth@outlook.com
@@ -97,9 +97,27 @@
   subrepo: devops
   binname: mirrord
   visiblename: mirrord
+  version: 3.296.0
+  origversion: 3.296.0-1~ops2deb
+  status: newest
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: mirrord
+  visiblename: mirrord
+  version: 3.295.0
+  origversion: 3.295.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: mirrord
+  visiblename: mirrord
   version: 3.288.0
   origversion: 3.288.0-1~ops2deb
-  status: outdated
+  status: legacy
   maintainers:
     - ops2deb@upciti.com
 - repo: wakemeops
@@ -117,6 +135,15 @@
   visiblename: mirrord
   version: 3.286.0
   origversion: 3.286.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: mirrord
+  visiblename: mirrord
+  version: 3.285.0
+  origversion: 3.285.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -504,33 +531,6 @@
   visiblename: mirrord
   version: 3.243.0
   origversion: 3.243.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: mirrord
-  visiblename: mirrord
-  version: 3.242.0
-  origversion: 3.242.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: mirrord
-  visiblename: mirrord
-  version: 3.241.0
-  origversion: 3.241.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: mirrord
-  visiblename: mirrord
-  version: 3.240.0
-  origversion: 3.240.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
