@@ -14,7 +14,7 @@ x install mirrord
 
 ## Code insight
 
-Total: **285,187** lines of code across **1106** files in the top 5 languages.
+Total: **285,254** lines of code across **1106** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -33,27 +33,27 @@ Total: **285,187** lines of code across **1106** files in the top 5 languages.
 ## Release
 
 - **Latest**: `3.299.0` (2026-12-17)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 5,465 · **Forks**: 230 · **Open issues**: 1,241 · **Contributors**: 72
+- **Stars**: 5,466 · **Forks**: 230 · **Open issues**: 1,241 · **Contributors**: 72
 
 ## Totals (cumulative)
 
-- **Releases**: 491 · **Merged PRs**: 3197 · **Open PRs**: 59 · **Closed issues**: 1232 · **Open issues**: 9 · **Commits**: 5060
+- **Releases**: 491 · **Merged PRs**: 3200 · **Open PRs**: 61 · **Closed issues**: 1232 · **Open issues**: 9 · **Commits**: 5063
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 11 | 190 | 54 | 6 | 7 | 160 |
-| last60d | 2026-10-21 | 26 | 300 | 58 | 6 | 8 | 368 |
-| 90d | 2026-09-21 | 40 | 459 | 59 | 8 | 8 | 1010 |
-| last180d | 2026-06-23 | 85 | 830 | 59 | 17 | 8 | 1682 |
-| 360d | 2025-12-25 | 100 | 1280 | 59 | 39 | 8 | 2116 |
-| last720d | 2024-12-30 | 100 | 1831 | 59 | 228 | 8 | 3338 |
+| 30d | 2026-11-21 | 11 | 193 | 56 | 6 | 7 | 163 |
+| last60d | 2026-10-22 | 25 | 298 | 60 | 6 | 8 | 371 |
+| 90d | 2026-09-22 | 40 | 456 | 61 | 8 | 8 | 1013 |
+| last180d | 2026-06-24 | 83 | 827 | 61 | 17 | 8 | 1685 |
+| 360d | 2025-12-26 | 100 | 1282 | 61 | 39 | 8 | 2119 |
+| last720d | 2024-12-31 | 100 | 1834 | 61 | 227 | 8 | 3341 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for mirrord lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:34:20Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T04:59:46Z._
