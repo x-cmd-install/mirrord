@@ -1,3 +1,14 @@
+- repo: nix_stable_25_05
+  srcname: mirrord
+  visiblename: mirrord
+  version: 3.141.0
+  origversion: null
+  status: outdated
+  summary: Run local processes in the context of Kubernetes environment
+  maintainers:
+    - wentworth@outlook.com
+  licenses:
+    - MIT
 - repo: aur
   srcname: mirrord
   binname: mirrord
@@ -25,21 +36,10 @@
 - repo: chocolatey
   binname: mirrord
   visiblename: mirrord (Kubernetes dev tool)
-  version: 3.296.0
+  version: 3.299.0
   origversion: null
-  status: newest
+  status: untrusted
   summary: Run local code in the context of your Kubernetes environment.
-- repo: nix_stable_25_05
-  srcname: mirrord
-  visiblename: mirrord
-  version: 3.141.0
-  origversion: null
-  status: outdated
-  summary: Run local processes in the context of Kubernetes environment
-  maintainers:
-    - wentworth@outlook.com
-  licenses:
-    - MIT
 - repo: nix_stable_25_11
   srcname: mirrord
   visiblename: mirrord
