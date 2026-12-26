@@ -14,11 +14,11 @@ x install mirrord
 
 ## 代码洞察
 
-合计: **286,232** 行代码（覆盖前 5 种语言、共 **1107** 个文件）。
+合计: **286,237** 行代码（覆盖前 5 种语言、共 **1107** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 238,069 | 6,792 | 30,726 | 958 |
+| Rust | 238,074 | 6,792 | 30,726 | 958 |
 | Json | 18,029 | 0 | 1 | 31 |
 | Tsx | 8,192 | 146 | 611 | 61 |
 | Yaml | 6,996 | 1,381 | 1,669 | 17 |
@@ -32,8 +32,8 @@ x install mirrord
 
 ## 发布
 
-- **最新版本**: `3.300.0` (2026-12-24)
-- **最近提交**: 2026-12-24
+- **最新版本**: `3.300.1` (2026-12-25)
+- **最近提交**: 2026-12-25
 - **Release 含资产**: 18 个
 
 ## 流行度
@@ -42,41 +42,41 @@ x install mirrord
 
 ## 累计统计
 
-- **发布数**: 492 · **已合并 PR**: 3221 · **开放 PR**: 71 · **已关闭 issue**: 1233 · **开放 issue**: 9 · **提交数**: 5084
+- **发布数**: 493 · **已合并 PR**: 3223 · **开放 PR**: 69 · **已关闭 issue**: 1233 · **开放 issue**: 9 · **提交数**: 5086
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 10 | 156 | 64 | 3 | 1 | 184 |
-| last60d | 2026-10-26 | 23 | 304 | 70 | 7 | 8 | 392 |
-| 90d | 2026-09-26 | 39 | 462 | 71 | 9 | 8 | 1034 |
-| last180d | 2026-06-28 | 82 | 837 | 71 | 18 | 8 | 1706 |
-| 360d | 2025-12-30 | 100 | 1297 | 71 | 40 | 8 | 2140 |
-| last720d | 2025-01-04 | 100 | 1850 | 71 | 226 | 8 | 3359 |
+| 30d | 2026-11-26 | 10 | 145 | 57 | 2 | 1 | 186 |
+| last60d | 2026-10-27 | 24 | 300 | 68 | 7 | 8 | 394 |
+| 90d | 2026-09-27 | 40 | 463 | 69 | 9 | 8 | 1036 |
+| last180d | 2026-06-29 | 83 | 829 | 69 | 18 | 8 | 1708 |
+| 360d | 2025-12-31 | 100 | 1297 | 69 | 40 | 8 | 2142 |
+| last720d | 2025-01-05 | 100 | 1852 | 69 | 226 | 8 | 3361 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [libmirrord_layer_linux_aarch64.so](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/libmirrord_layer_linux_aarch64.so) | 17.1 MiB | `native/linux/arm64` |
-| [libmirrord_layer_linux_x86_64.so](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/libmirrord_layer_linux_x86_64.so) | 12.0 MiB | `native/linux/x64` |
-| [libmirrord_layer_mac_universal.dylib](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/libmirrord_layer_mac_universal.dylib) | 20.6 MiB | `other` |
-| [mirrord.exe](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/mirrord.exe) | 119.7 MiB | `other` |
-| [mirrord.exe.sha256](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/mirrord.exe.sha256) | 64 B | `other` |
-| [mirrord.msi](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/mirrord.msi) | 34.0 MiB | `other` |
-| [mirrord.msi.sha256](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/mirrord.msi.sha256) | 64 B | `other` |
-| [mirrord_layer_win.dll](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/mirrord_layer_win.dll) | 9.3 MiB | `other` |
-| [mirrord_layer_win.dll.sha256](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/mirrord_layer_win.dll.sha256) | 64 B | `other` |
-| [mirrord_linux_aarch64](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/mirrord_linux_aarch64) | 101.6 MiB | `native/linux/arm64` |
-| [mirrord_linux_aarch64.shasum256](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/mirrord_linux_aarch64.shasum256) | 92 B | `native/linux/arm64` |
-| [mirrord_linux_aarch64.zip](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/mirrord_linux_aarch64.zip) | 38.7 MiB | `native/linux/arm64` |
-| [mirrord_linux_x86_64](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/mirrord_linux_x86_64) | 107.8 MiB | `native/linux/x64` |
-| [mirrord_linux_x86_64.shasum256](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/mirrord_linux_x86_64.shasum256) | 91 B | `native/linux/x64` |
-| [mirrord_linux_x86_64.zip](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/mirrord_linux_x86_64.zip) | 40.4 MiB | `native/linux/x64` |
-| [mirrord_mac_universal](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/mirrord_mac_universal) | 270.6 MiB | `other` |
-| [mirrord_mac_universal.shasum256](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/mirrord_mac_universal.shasum256) | 92 B | `other` |
-| [mirrord_mac_universal.zip](https://github.com/metalbear-co/mirrord/releases/download/3.300.0/mirrord_mac_universal.zip) | 126.1 MiB | `other` |
+| [libmirrord_layer_linux_aarch64.so](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/libmirrord_layer_linux_aarch64.so) | 17.3 MiB | `native/linux/arm64` |
+| [libmirrord_layer_linux_x86_64.so](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/libmirrord_layer_linux_x86_64.so) | 12.1 MiB | `native/linux/x64` |
+| [libmirrord_layer_mac_universal.dylib](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/libmirrord_layer_mac_universal.dylib) | 21.0 MiB | `other` |
+| [mirrord.exe](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord.exe) | 119.5 MiB | `other` |
+| [mirrord.exe.sha256](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord.exe.sha256) | 64 B | `other` |
+| [mirrord.msi](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord.msi) | 34.0 MiB | `other` |
+| [mirrord.msi.sha256](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord.msi.sha256) | 64 B | `other` |
+| [mirrord_layer_win.dll](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_layer_win.dll) | 9.1 MiB | `other` |
+| [mirrord_layer_win.dll.sha256](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_layer_win.dll.sha256) | 64 B | `other` |
+| [mirrord_linux_aarch64](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_linux_aarch64) | 101.9 MiB | `native/linux/arm64` |
+| [mirrord_linux_aarch64.shasum256](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_linux_aarch64.shasum256) | 92 B | `native/linux/arm64` |
+| [mirrord_linux_aarch64.zip](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_linux_aarch64.zip) | 38.8 MiB | `native/linux/arm64` |
+| [mirrord_linux_x86_64](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_linux_x86_64) | 107.9 MiB | `native/linux/x64` |
+| [mirrord_linux_x86_64.shasum256](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_linux_x86_64.shasum256) | 91 B | `native/linux/x64` |
+| [mirrord_linux_x86_64.zip](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_linux_x86_64.zip) | 40.5 MiB | `native/linux/x64` |
+| [mirrord_mac_universal](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_mac_universal) | 271.6 MiB | `other` |
+| [mirrord_mac_universal.shasum256](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_mac_universal.shasum256) | 92 B | `other` |
+| [mirrord_mac_universal.zip](https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_mac_universal.zip) | 126.6 MiB | `other` |
 
 ## 改进这些数据
 
@@ -87,4 +87,4 @@ mirrord 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T05:31:04Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T05:28:23Z._
