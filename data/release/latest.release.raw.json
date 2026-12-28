@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 125282080,
       "digest": "sha256:17af10a08cb7758abf734d6e1045872eb871fe8c1753383941fb8dc8d31ea1fb",
-      "download_count": 39,
+      "download_count": 80,
       "created_at": "2026-12-25T08:09:54Z",
       "updated_at": "2026-12-25T08:09:59Z",
       "browser_download_url": "https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord.exe"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:0b0b6cb925cec4d47e724258a169fabd627ef948b2c49188210a2949cddc1958",
-      "download_count": 13,
+      "download_count": 17,
       "created_at": "2026-12-25T08:09:54Z",
       "updated_at": "2026-12-25T08:09:54Z",
       "browser_download_url": "https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord.exe.sha256"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 35655680,
       "digest": "sha256:317fef5958fc594f259853dfa9d9af09e00ee3e6e258ea11dc83f9eb710ca7bd",
-      "download_count": 86,
+      "download_count": 100,
       "created_at": "2026-12-25T08:09:54Z",
       "updated_at": "2026-12-25T08:10:09Z",
       "browser_download_url": "https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord.msi"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 106857096,
       "digest": "sha256:7189da85456a2691965554aa4fbf761c1b64df0cbf4cc3be5cae837d979b537b",
-      "download_count": 231,
+      "download_count": 439,
       "created_at": "2026-12-25T08:09:54Z",
       "updated_at": "2026-12-25T08:10:00Z",
       "browser_download_url": "https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_linux_aarch64"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 92,
       "digest": "sha256:167406af9596811885e8b77a3c60d1fe0a89ce7562388e951ddecd240bc39baa",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-25T08:09:54Z",
       "updated_at": "2026-12-25T08:09:55Z",
       "browser_download_url": "https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_linux_aarch64.shasum256"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 40674912,
       "digest": "sha256:acbebcc27cae91b19bcf739126aa472dde5bc27feeebd47fd0ac265e7ecb3c8f",
-      "download_count": 21,
+      "download_count": 27,
       "created_at": "2026-12-25T08:09:54Z",
       "updated_at": "2026-12-25T08:10:13Z",
       "browser_download_url": "https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_linux_aarch64.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 113094560,
       "digest": "sha256:de1727a1b246a66db25109063b223f6b9f22bbde66372e6efcc0d9466870ca92",
-      "download_count": 816,
+      "download_count": 1342,
       "created_at": "2026-12-25T08:09:54Z",
       "updated_at": "2026-12-25T08:09:58Z",
       "browser_download_url": "https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_linux_x86_64"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 91,
       "digest": "sha256:d7ae6058ce3d768de119861a6fe40a8945068f289b07b6229ac38e746d099c51",
-      "download_count": 41,
+      "download_count": 72,
       "created_at": "2026-12-25T08:09:54Z",
       "updated_at": "2026-12-25T08:09:54Z",
       "browser_download_url": "https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_linux_x86_64.shasum256"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 42433839,
       "digest": "sha256:95b4b1964e7378aa7574b4681e3100f03d1123fb4729e6e8d75ceb0ea6dc077d",
-      "download_count": 442,
+      "download_count": 687,
       "created_at": "2026-12-25T08:09:54Z",
       "updated_at": "2026-12-25T08:10:10Z",
       "browser_download_url": "https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_linux_x86_64.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 284765152,
       "digest": "sha256:04d36eda183d24820adcda355eba4bb6085a84fd5c3e88fe917b50ac1791d254",
-      "download_count": 615,
+      "download_count": 1317,
       "created_at": "2026-12-25T08:09:54Z",
       "updated_at": "2026-12-25T08:10:17Z",
       "browser_download_url": "https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_mac_universal"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 92,
       "digest": "sha256:7bfaa59596add90aa7e60ac61589072d72fa1560c7c7fb1bf4ef3b18fff30930",
-      "download_count": 12,
+      "download_count": 19,
       "created_at": "2026-12-25T08:09:54Z",
       "updated_at": "2026-12-25T08:09:54Z",
       "browser_download_url": "https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_mac_universal.shasum256"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 132714550,
       "digest": "sha256:08d88e087ec1c1ec7107f6cd04663891bef3dad4cf1e49824d7bf3dbf7fc25f3",
-      "download_count": 498,
+      "download_count": 761,
       "created_at": "2026-12-25T08:09:54Z",
       "updated_at": "2026-12-25T08:09:59Z",
       "browser_download_url": "https://github.com/metalbear-co/mirrord/releases/download/3.300.1/mirrord_mac_universal.zip"
