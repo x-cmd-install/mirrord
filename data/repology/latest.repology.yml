@@ -1,7 +1,16 @@
-- repo: nix_stable_25_05
+- repo: wakemeops
+  subrepo: devops
+  binname: mirrord
+  visiblename: mirrord
+  version: 3.286.0
+  origversion: 3.286.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: nix_stable_25_11
   srcname: mirrord
   visiblename: mirrord
-  version: 3.141.0
+  version: 3.173.2
   origversion: null
   status: outdated
   summary: Run local processes in the context of Kubernetes environment
@@ -36,14 +45,14 @@
 - repo: chocolatey
   binname: mirrord
   visiblename: mirrord (Kubernetes dev tool)
-  version: 3.299.0
+  version: 3.300.1
   origversion: null
-  status: untrusted
+  status: outdated
   summary: Run local code in the context of your Kubernetes environment.
-- repo: nix_stable_25_11
+- repo: nix_stable_25_05
   srcname: mirrord
   visiblename: mirrord
-  version: 3.173.2
+  version: 3.141.0
   origversion: null
   status: outdated
   summary: Run local processes in the context of Kubernetes environment
@@ -76,7 +85,7 @@
 - repo: nix_unstable
   srcname: mirrord
   visiblename: mirrord
-  version: 3.294.0
+  version: 3.298.0
   origversion: null
   status: outdated
   summary: Run local processes in the context of Kubernetes environment
@@ -84,13 +93,55 @@
     - wentworth@outlook.com
   licenses:
     - MIT
+- repo: vaur
+  srcname: mirrord
+  binname: mirrord
+  visiblename: mirrord
+  version: 3.106.0
+  origversion: 3.106.0-1
+  status: outdated
+  summary: Connect your local process and your cloud environment, and run local code in cloud conditions
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: mirrord-bin
+  binname: mirrord-bin
+  visiblename: mirrord-bin
+  version: 3.290.0
+  origversion: 3.290.0-1
+  status: outdated
+  summary: Run your service in the context of your cloud environment.
+  maintainers:
+    - komex@aur
+  licenses:
+    - MIT
+- repo: wakemeops
+  subrepo: devops
+  binname: mirrord
+  visiblename: mirrord
+  version: 3.301.0
+  origversion: 3.301.0-1~ops2deb
+  status: newest
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: mirrord
+  visiblename: mirrord
+  version: 3.300.1
+  origversion: 3.300.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: wakemeops
   subrepo: devops
   binname: mirrord
   visiblename: mirrord
   version: 3.296.0
   origversion: 3.296.0-1~ops2deb
-  status: newest
+  status: legacy
   maintainers:
     - ops2deb@upciti.com
 - repo: wakemeops
@@ -126,42 +177,6 @@
   visiblename: mirrord
   version: 3.287.0
   origversion: 3.287.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: mirrord
-  visiblename: mirrord
-  version: 3.286.0
-  origversion: 3.286.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: mirrord
-  visiblename: mirrord
-  version: 3.285.0
-  origversion: 3.285.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: mirrord
-  visiblename: mirrord
-  version: 3.284.0
-  origversion: 3.284.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: mirrord
-  visiblename: mirrord
-  version: 3.283.0
-  origversion: 3.283.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -520,8 +535,8 @@
   subrepo: devops
   binname: mirrord
   visiblename: mirrord
-  version: 3.244.1
-  origversion: 3.244.1-1~ops2deb
+  version: 3.285.0
+  origversion: 3.285.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -529,8 +544,17 @@
   subrepo: devops
   binname: mirrord
   visiblename: mirrord
-  version: 3.243.0
-  origversion: 3.243.0-1~ops2deb
+  version: 3.284.0
+  origversion: 3.284.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: mirrord
+  visiblename: mirrord
+  version: 3.283.0
+  origversion: 3.283.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
