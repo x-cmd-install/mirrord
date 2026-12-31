@@ -14,12 +14,12 @@ x install mirrord
 
 ## Code insight
 
-Total: **289,120** lines of code across **1113** files in the top 5 languages.
+Total: **289,497** lines of code across **1113** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 240,903 | 6,858 | 31,050 | 964 |
-| Json | 18,029 | 0 | 1 | 31 |
+| Rust | 241,227 | 6,868 | 31,086 | 964 |
+| Json | 18,082 | 0 | 1 | 31 |
 | Tsx | 8,193 | 146 | 611 | 61 |
 | Yaml | 6,996 | 1,390 | 1,669 | 17 |
 | TypeScript | 4,163 | 351 | 461 | 40 |
@@ -38,22 +38,22 @@ Total: **289,120** lines of code across **1113** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,480 · **Forks**: 231 · **Open issues**: 1,244 · **Contributors**: 73
+- **Stars**: 5,478 · **Forks**: 232 · **Open issues**: 1,245 · **Contributors**: 73
 
 ## Totals (cumulative)
 
-- **Releases**: 495 · **Merged PRs**: 3256 · **Open PRs**: 66 · **Closed issues**: 1235 · **Open issues**: 9 · **Commits**: 5119
+- **Releases**: 495 · **Merged PRs**: 3259 · **Open PRs**: 64 · **Closed issues**: 1235 · **Open issues**: 10 · **Commits**: 5122
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 11 | 140 | 56 | 2 | 2 | 162 |
-| last60d | 2026-10-31 | 23 | 315 | 65 | 9 | 8 | 313 |
-| 90d | 2026-10-01 | 39 | 467 | 66 | 11 | 8 | 897 |
-| last180d | 2026-07-03 | 81 | 839 | 66 | 20 | 8 | 1709 |
-| 360d | 2026-01-04 | 100 | 1328 | 66 | 42 | 8 | 2170 |
-| last720d | 2025-01-09 | 100 | 1883 | 66 | 224 | 8 | 3391 |
+| 30d | 2026-12-01 | 11 | 132 | 54 | 2 | 3 | 165 |
+| last60d | 2026-11-01 | 23 | 317 | 63 | 9 | 9 | 316 |
+| 90d | 2026-10-02 | 39 | 460 | 64 | 11 | 9 | 900 |
+| last180d | 2026-07-04 | 80 | 841 | 64 | 20 | 9 | 1712 |
+| 360d | 2026-01-05 | 100 | 1328 | 64 | 42 | 9 | 2173 |
+| last720d | 2025-01-10 | 100 | 1884 | 64 | 224 | 9 | 3391 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for mirrord lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T05:50:37Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T05:52:25Z._
