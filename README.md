@@ -38,22 +38,22 @@ Total: **289,497** lines of code across **1113** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,478 · **Forks**: 233 · **Open issues**: 1,245 · **Contributors**: 73
+- **Stars**: 5,480 · **Forks**: 233 · **Open issues**: 1,245 · **Contributors**: 73
 
 ## Totals (cumulative)
 
-- **Releases**: 495 · **Merged PRs**: 3260 · **Open PRs**: 65 · **Closed issues**: 1235 · **Open issues**: 10 · **Commits**: 5123
+- **Releases**: 495 · **Merged PRs**: 3260 · **Open PRs**: 66 · **Closed issues**: 1235 · **Open issues**: 10 · **Commits**: 5123
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 11 | 128 | 52 | 2 | 3 | 166 |
-| last60d | 2026-11-02 | 22 | 313 | 64 | 9 | 9 | 317 |
-| 90d | 2026-10-03 | 38 | 459 | 64 | 11 | 9 | 901 |
-| last180d | 2026-07-05 | 80 | 841 | 65 | 20 | 9 | 1713 |
-| 360d | 2026-01-06 | 100 | 1328 | 65 | 42 | 9 | 2174 |
-| last720d | 2025-01-11 | 100 | 1885 | 65 | 224 | 9 | 3392 |
+| 30d | 2026-12-03 | 10 | 122 | 53 | 2 | 3 | 166 |
+| last60d | 2026-11-03 | 22 | 309 | 65 | 9 | 9 | 317 |
+| 90d | 2026-10-04 | 38 | 458 | 65 | 11 | 9 | 901 |
+| last180d | 2026-07-06 | 79 | 836 | 66 | 20 | 9 | 1713 |
+| 360d | 2026-01-07 | 100 | 1327 | 66 | 41 | 9 | 2174 |
+| last720d | 2025-01-12 | 100 | 1885 | 66 | 224 | 9 | 3392 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for mirrord lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:15:46Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:41:58Z._
